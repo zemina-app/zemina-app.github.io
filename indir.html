@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zemina'yı indir</title>
+<script>
+// QR kod buraya gelir: telefon türüne göre doğru mağazaya yönlendirir.
+(function(){
+  var ua = navigator.userAgent || '';
+  var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var android = /Android/i.test(ua);
+  var PLAY = 'https://play.google.com/store/apps/details?id=com.zemina.app';
+  var APPSTORE = 'https://apps.apple.com/tr/app/id6840609817';
+  if (android) location.replace(PLAY);
+  else if (ios) location.replace(APPSTORE);
+})();
+</script>
+<style>
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#F5F5F1;color:#121410;text-align:center}
+main{max-width:420px;margin:0 auto;padding:48px 20px}
+h1{font-size:28px;margin:0 0 8px}
+p{color:#55574F}
+a.b{display:block;margin:14px 0;padding:16px;border-radius:999px;background:#121410;color:#D4E83A;font-weight:700;text-decoration:none;font-size:17px}
+</style></head><body><main>
+<h1>Zemina</h1>
+<p>Ücretsiz sanal drone videosu ve ilan görseli</p>
+<a class="b" href="https://play.google.com/store/apps/details?id=com.zemina.app">Google Play'den indir</a>
+<a class="b" href="https://apps.apple.com/tr/app/id6840609817">App Store'dan indir</a>
+</main></body></html>
